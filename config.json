@@ -1,0 +1,70 @@
+{
+  "token": "PON_AQUI_TU_TOKEN_NUEVO",
+  "admin_id": 8604928266,
+  "bot_name": "NX Store Bot",
+  "support_username": "@V00lkkk",
+
+  "ia_enabled": false,
+  "openai_api_key": "",
+  "openai_model": "gpt-4o-mini",
+
+  "welcome_text": "👋 Bienvenido a NX Store.\n\nAquí puedes ver mis productos digitales, resolver dudas y pedir información.\n\nElige una opción del menú:",
+
+  "autorespuesta_activa": true,
+  "autorespuesta_texto": "Hola, ahora mismo estoy algo liado, pero he recibido tu mensaje. Te responderé lo antes posible.",
+
+  "lead_message": "✅ Perfecto, he guardado tu interés.\n\nTe responderé lo antes posible con más información.",
+
+  "products": [
+    {
+      "id": "shopify",
+      "name": "🛒 +20 Plantillas Shopify",
+      "short": "+20 plantillas Shopify listas para usar.",
+      "description": "Pack con más de 20 plantillas Shopify para montar o mejorar tiendas online.\n\nIdeales para ahorrar tiempo, mejorar la imagen de la tienda y tener una base más profesional.",
+      "image_url": "https://i.ibb.co/xtWS5G12/5cf3b080-2c51-448b-92ea-09bc041b1a69.png"
+    },
+    {
+      "id": "facturas",
+      "name": "🧾 +100 Facturas Personalizables",
+      "short": "+100 facturas editables y personalizables.",
+      "description": "Pack con más de 100 facturas personalizables.\n\nPerfecto para tiendas, pedidos, clientes y organización de documentos profesionales.",
+      "image_url": "https://i.ibb.co/0R6FP8CD/e95cf98f-f83e-4f38-9c65-b5a7e095e522.png"
+    },
+    {
+      "id": "proveedores",
+      "name": "📦 +35 Proveedores Premium",
+      "short": "+35 proveedores premium seleccionados.",
+      "description": "Pack con más de 35 proveedores premium.\n\nIdeal para encontrar productos, ampliar catálogo y tener más opciones para tu tienda online.",
+      "image_url": "https://i.ibb.co/jPRr84DL/Save-Clip-App-658825764-17940477840175710-8580042811768059511-n.jpg"
+    }
+  ],
+
+  "faq": [
+    {
+      "q": "¿Qué productos hay?",
+      "a": "Actualmente hay 3 packs principales:\n\n🛒 +20 Plantillas Shopify\n🧾 +100 Facturas personalizables\n📦 +35 Proveedores premium"
+    },
+    {
+      "q": "¿Los productos son digitales?",
+      "a": "Sí, todos los productos son digitales."
+    },
+    {
+      "q": "¿Cómo recibo el producto?",
+      "a": "Después de confirmar la compra, recibirás el archivo o acceso correspondiente."
+    },
+    {
+      "q": "¿Las facturas son editables?",
+      "a": "Sí, las facturas son personalizables y editables."
+    },
+    {
+      "q": "¿Las plantillas Shopify vienen listas?",
+      "a": "Sí, son plantillas preparadas para usar como base y adaptar a tu tienda."
+    },
+    {
+      "q": "¿El pack de proveedores incluye más de 35?",
+      "a": "Sí, incluye más de 35 proveedores premium seleccionados."
+    }
+  ],
+
+  "ai_sales_context": "Eres un asistente de ventas de NX Store. Vendemos productos digitales: +20 Plantillas Shopify, +100 Facturas Personalizables y +35 Proveedores Premium. Responde de forma clara, amable y orientada a ayudar al cliente a elegir. No prometas resultados garantizados. Si el cliente quiere comprar, dile que pulse 'Me interesa' o contacte soporte."
+}
